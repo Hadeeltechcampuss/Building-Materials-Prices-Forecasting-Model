@@ -1,0 +1,7 @@
+Group,Materials,LSTM_MAPE,GRU_MAPE,ARIMA_MAPE
+Reinforcing iron,7,3.188,3.271,3.359
+Wires and cables,11,1.825,1.873,1.641
+"Concrete, cement and block",8,1.038,1.028,0.987
+Wood,4,2.185,2.236,2.452
+Sand,3,1.737,1.721,2.113
+Other,5,1.525,1.531,1.639

@@ -1,0 +1,39 @@
+Material,Group,LSTM_improvement_vs_ARIMA_pct,GRU_improvement_vs_ARIMA_pct
+6mm National Reinforcing Iron,Reinforcing iron,-5.313,-11.634
+8mm National Reinforcing Iron,Reinforcing iron,20.965,14.214
+10mm National Reinforcing Iron,Reinforcing iron,25.023,21.258
+12mm National Reinforcing Iron,Reinforcing iron,-13.785,-13.673
+14mm National Reinforcing Iron,Reinforcing iron,-9.598,-9.814
+16mm National Reinforcing Iron,Reinforcing iron,3.956,4.526
+18mm National Reinforcing Iron,Reinforcing iron,-18.056,-17.118
+2.5mm National electrical wires,Wires and cables,1.086,2.221
+4mm National Electrical wires,Wires and cables,-19.117,-22.153
+6mm National Electrical wires,Wires and cables,-9.817,-19.902
+10mm National Electrical cables,Wires and cables,-9.212,-11.213
+25mm National Electrical cables,Wires and cables,-15.437,-19.662
+35mm National Electrical cables,Wires and cables,-20.335,-27.223
+50mm National Electrical cables,Wires and cables,-19.394,-21.335
+70mm National Electrical cables,Wires and cables,-19.143,-23.595
+95mm National Electrical cables,Wires and cables,-19.535,-19.671
+120mm National Electrical cables,Wires and cables,-3.491,-4.377
+300mm National Electrical cables,Wires and cables,4.126,0.581
+15cm Black Block,"Concrete, cement and block",-4.437,-3.447
+20cm Black Block,"Concrete, cement and block",-5.78,-6.504
+250 K Normal Concrete,"Concrete, cement and block",-13.9,-10.192
+250 K Resistant Concrete,"Concrete, cement and block",-6.671,-6.643
+350 K Normal Concrete,"Concrete, cement and block",-10.061,-6.117
+350 K Resistant Concrete,"Concrete, cement and block",-4.734,-2.858
+Black National Cement,"Concrete, cement and block",-7.449,-8.861
+White National Cement,"Concrete, cement and block",21.247,21.297
+African Teak Wood,Wood,-9.148,-11.188
+Chilian Wood,Wood,12.404,5.398
+Indonesian Ablakash Wood,Wood,19.269,19.324
+Romanian Wood,Wood,18.045,19.397
+Mixed Sand (sand and pebble),Sand,14.299,12.733
+Red Sand,Sand,35.954,37.169
+white soft Sand,Sand,-1.26,0.373
+"Aluminum (Saudi, Arch side)",Other,10.629,4.077
+Chinese Iron-binding cables,Other,3.666,3.241
+Coal,Other,3.709,-2.58
+National Gypsum,Other,11.263,21.662
+National Marble Tiles,Other,5.045,2.185

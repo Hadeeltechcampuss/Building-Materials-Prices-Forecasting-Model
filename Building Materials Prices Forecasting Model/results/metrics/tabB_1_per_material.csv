@@ -1,0 +1,39 @@
+Material,Group,LSTM_MAE,LSTM_RMSE,LSTM_MAPE,GRU_MAE,GRU_RMSE,GRU_MAPE,ARIMA_MAE,ARIMA_RMSE,ARIMA_MAPE,Best_model
+6mm National Reinforcing Iron,Reinforcing iron,70.403,120.589,1.685,74.809,128.588,1.786,66.819,106.172,1.6,ARIMA
+8mm National Reinforcing Iron,Reinforcing iron,128.863,285.446,3.881,140.585,315.938,4.213,155.212,256.883,4.911,LSTM
+10mm National Reinforcing Iron,Reinforcing iron,128.89,273.327,3.837,136.546,301.0,4.03,162.811,256.078,5.118,LSTM
+12mm National Reinforcing Iron,Reinforcing iron,96.848,160.241,3.212,97.54,171.488,3.209,84.414,148.133,2.823,ARIMA
+14mm National Reinforcing Iron,Reinforcing iron,98.245,164.537,3.251,99.308,177.904,3.257,89.047,149.485,2.966,ARIMA
+16mm National Reinforcing Iron,Reinforcing iron,98.654,167.647,3.268,99.026,180.786,3.248,102.388,175.663,3.402,GRU
+18mm National Reinforcing Iron,Reinforcing iron,96.248,164.216,3.182,96.447,176.988,3.157,80.927,146.26,2.695,ARIMA
+2.5mm National electrical wires,Wires and cables,0.022,0.029,1.881,0.022,0.029,1.86,0.022,0.03,1.902,GRU
+4mm National Electrical wires,Wires and cables,0.027,0.037,1.624,0.028,0.037,1.665,0.023,0.032,1.363,ARIMA
+6mm National Electrical wires,Wires and cables,0.036,0.051,1.357,0.039,0.053,1.482,0.032,0.047,1.236,ARIMA
+10mm National Electrical cables,Wires and cables,0.445,0.575,2.061,0.453,0.579,2.099,0.402,0.522,1.887,ARIMA
+25mm National Electrical cables,Wires and cables,0.789,1.036,1.682,0.818,1.053,1.744,0.671,0.988,1.457,ARIMA
+35mm National Electrical cables,Wires and cables,1.205,1.471,1.982,1.273,1.528,2.096,0.986,1.492,1.647,ARIMA
+50mm National Electrical cables,Wires and cables,1.773,2.229,2.071,1.805,2.272,2.104,1.476,2.065,1.734,ARIMA
+70mm National Electrical cables,Wires and cables,2.072,2.677,1.684,2.154,2.775,1.747,1.713,2.44,1.413,ARIMA
+95mm National Electrical cables,Wires and cables,3.329,4.335,1.973,3.338,4.369,1.975,2.729,3.853,1.65,ARIMA
+120mm National Electrical cables,Wires and cables,4.499,6.264,2.124,4.539,6.094,2.143,4.287,5.688,2.053,ARIMA
+300mm National Electrical cables,Wires and cables,8.595,11.625,1.632,8.905,11.948,1.693,8.802,11.575,1.703,LSTM
+15cm Black Block,"Concrete, cement and block",15.066,19.786,0.886,14.909,19.686,0.878,14.425,18.82,0.849,ARIMA
+20cm Black Block,"Concrete, cement and block",15.941,19.357,0.905,16.036,19.675,0.911,15.063,20.223,0.856,ARIMA
+250 K Normal Concrete,"Concrete, cement and block",2.262,2.98,1.192,2.187,2.985,1.153,1.994,2.932,1.046,ARIMA
+250 K Resistant Concrete,"Concrete, cement and block",2.176,2.877,1.095,2.176,2.951,1.094,2.049,2.983,1.026,ARIMA
+350 K Normal Concrete,"Concrete, cement and block",2.292,2.954,1.092,2.209,2.952,1.053,2.086,3.061,0.993,ARIMA
+350 K Resistant Concrete,"Concrete, cement and block",2.266,3.023,1.031,2.225,3.096,1.013,2.17,3.191,0.985,ARIMA
+Black National Cement,"Concrete, cement and block",0.238,0.29,1.572,0.241,0.303,1.592,0.222,0.262,1.463,ARIMA
+White National Cement,"Concrete, cement and block",0.203,0.271,0.532,0.202,0.275,0.532,0.257,0.317,0.676,GRU
+African Teak Wood,Wood,136.858,186.525,2.218,139.654,192.752,2.26,124.476,182.687,2.032,ARIMA
+Chilian Wood,Wood,42.963,64.771,2.609,46.526,73.085,2.818,49.006,75.442,2.979,LSTM
+Indonesian Ablakash Wood,Wood,43.535,62.736,1.325,43.541,67.733,1.324,53.801,83.514,1.641,GRU
+Romanian Wood,Wood,40.326,60.07,2.586,39.872,62.257,2.543,49.004,83.324,3.155,GRU
+Mixed Sand (sand and pebble),Sand,0.573,0.884,1.197,0.584,0.853,1.219,0.676,0.969,1.396,LSTM
+Red Sand,Sand,0.537,0.732,1.707,0.527,0.725,1.675,0.877,1.2,2.665,GRU
+white soft Sand,Sand,1.654,2.624,2.306,1.628,2.605,2.269,1.634,2.432,2.278,GRU
+"Aluminum (Saudi, Arch side)",Other,1.367,2.205,1.535,1.468,2.455,1.648,1.522,2.399,1.718,LSTM
+Chinese Iron-binding cables,Other,1.432,1.839,2.551,1.445,1.871,2.563,1.516,2.132,2.648,LSTM
+Coal,Other,0.135,0.175,1.287,0.144,0.18,1.371,0.139,0.188,1.337,LSTM
+National Gypsum,Other,0.267,0.367,1.665,0.236,0.342,1.47,0.301,0.368,1.876,GRU
+National Marble Tiles,Other,0.137,0.194,0.586,0.141,0.193,0.604,0.144,0.189,0.617,LSTM

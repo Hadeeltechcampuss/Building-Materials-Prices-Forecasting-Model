@@ -1,0 +1,7 @@
+Figure,Group,Material,Rank_in_group,Group_size,Three_model_mean_MAPE,LSTM_MAPE,GRU_MAPE,ARIMA_MAPE
+Fig 4.4,Reinforcing iron,14mm National Reinforcing Iron,4,7,3.158,3.251,3.257,2.966
+Fig 4.5,Wires and cables,95mm National Electrical cables,6,11,1.866,1.973,1.975,1.65
+Fig 4.6,"Concrete, cement and block",350 K Normal Concrete,5,8,1.046,1.092,1.053,0.993
+Fig 4.7,Wood,Romanian Wood,3,4,2.761,2.586,2.543,3.155
+Fig 4.8,Sand,Red Sand,2,3,2.016,1.707,1.675,2.665
+Fig 4.9,Other,"Aluminum (Saudi, Arch side)",3,5,1.634,1.535,1.648,1.718

@@ -1,0 +1,5 @@
+Model,Wins_MAPE,Share_pct,Mean_MAPE,Improvement_vs_ARIMA_pct,Median_material_improvement_pct,Tied_models
+LSTM,9,23.684,1.902,2.074,-4.586,
+GRU,8,21.053,1.934,0.408,-3.912,
+ARIMA,21,55.263,1.942,,,
+Tie,0,0.0,,,,

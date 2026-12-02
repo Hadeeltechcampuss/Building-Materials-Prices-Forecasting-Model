@@ -1,0 +1,39 @@
+material,key,unit,unit_labels_raw,family,first_month,last_month,observed_months,calendar_months
+Black National Cement,black national cement,50kg,50 Kg,Cement,2013-01-01,2025-11-01,155,155
+White National Cement,white national cement,50kg,50 Kg,Cement,2013-01-01,2025-11-01,155,155
+National Gypsum,national gypsum,40kg,40 Kg,Other,2013-01-01,2025-11-01,155,155
+white soft Sand,white soft sand,1m3,1 M3,Sand,2013-01-01,2025-11-01,155,155
+Mixed Sand (sand and pebble),mixed sand (sand and pebble),1m3,1 M3,Sand,2013-01-01,2025-11-01,155,155
+Red Sand,red sand,1m3,1 M3,Sand,2013-01-01,2025-11-01,155,155
+15cm Black Block,15cm black block,1000grain,1000 Grain,Concrete blocks,2013-01-01,2025-11-01,155,155
+20cm Black Block,20cm black block,1000grain,1000 Grain,Concrete blocks,2013-01-01,2025-11-01,155,155
+350 K Resistant Concrete,350 k resistant concrete,1m3,1 M3,Ready-mix concrete,2013-01-01,2025-11-01,155,155
+250 K Resistant Concrete,250 k resistant concrete,1m3,1 M3,Ready-mix concrete,2013-01-01,2025-11-01,155,155
+350 K Normal Concrete,350 k normal concrete,1m3,1 M3,Ready-mix concrete,2013-01-01,2025-11-01,155,155
+250 K Normal Concrete,250 k normal concrete,1m3,1 M3,Ready-mix concrete,2013-01-01,2025-11-01,155,155
+National Marble Tiles,national marble tiles,1m2,1 M2; 1M2,Other,2013-01-01,2025-11-01,155,155
+6mm National Reinforcing Iron,6mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+8mm National Reinforcing Iron,8mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+10mm National Reinforcing Iron,10mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+12mm National Reinforcing Iron,12mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+14mm National Reinforcing Iron,14mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+16mm National Reinforcing Iron,16mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+18mm National Reinforcing Iron,18mm national reinforcing iron,1ton,1 Ton,Reinforcing iron,2013-01-01,2025-11-01,155,155
+Chinese Iron-binding cables,chinese iron-binding cables,10kg,10 Kg,Other,2013-01-01,2025-11-01,155,155
+2.5mm National electrical wires,2.5mm national electrical wires,1m,1 M; nan,Copper cables/wires,2013-01-01,2025-11-01,155,155
+4mm National Electrical wires,4mm national electrical wires,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+6mm National Electrical wires,6mm national electrical wires,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+10mm National Electrical cables,10mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+25mm National Electrical cables,25mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+35mm National Electrical cables,35mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+50mm National Electrical cables,50mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+70mm National Electrical cables,70mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+95mm National Electrical cables,95mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+120mm National Electrical cables,120mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+300mm National Electrical cables,300mm national electrical cables,1m,1 M,Copper cables/wires,2013-01-01,2025-11-01,155,155
+"Aluminum (Saudi, Arch side)","aluminum (saudi, arch side)",5.8m,5.8 M,Other,2013-01-01,2025-11-01,155,155
+Chilian Wood,chilian wood,1m3,1 M3,Wood,2013-01-01,2025-11-01,155,155
+Romanian Wood,romanian wood,1m3,1 M3,Wood,2013-01-01,2025-11-01,155,155
+African Teak Wood,african teak wood,1m3,1 M3,Wood,2013-01-01,2025-11-01,155,155
+Indonesian Ablakash Wood,indonesian ablakash wood,1m3,1 M3,Wood,2013-01-01,2025-11-01,155,155
+Coal,coal,1kg,1 KG,Other,2013-01-01,2025-11-01,155,155

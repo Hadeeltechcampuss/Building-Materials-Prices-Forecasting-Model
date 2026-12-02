@@ -1,0 +1,4 @@
+Model,Mean_MAPE,Median_MAPE,Std_MAPE,Min_MAPE,Min_material,Max_MAPE,Max_material
+LSTM,1.902,1.684,0.851,0.532,White National Cement,3.881,8mm National Reinforcing Iron
+GRU,1.934,1.745,0.886,0.532,White National Cement,4.213,8mm National Reinforcing Iron
+ARIMA,1.942,1.677,1.028,0.617,National Marble Tiles,5.118,10mm National Reinforcing Iron

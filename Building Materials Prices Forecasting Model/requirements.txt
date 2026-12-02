@@ -1,0 +1,12 @@
+# Python 3.10.10. These are the versions used to produce the thesis results.
+neuralforecast==3.0.2
+torch==2.2.2
+pytorch-lightning==2.6.1
+coreforecast==0.0.17
+utilsforecast==0.2.15
+statsmodels==0.14.6
+scipy==1.15.3
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.10.8
+openpyxl==3.1.5
